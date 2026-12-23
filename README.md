@@ -14,6 +14,7 @@ It covers the whole path: connecting the two, finding a story, designing charact
 | Borrow a character | [Character bank](prompts/character_bank.md) |
 | Start with a small project | [Last Stop, Moon Street](examples/last_stop_moon_street/README.md) |
 | See a bigger project | [The Lantern Courier](examples/lantern_courier/README.md) |
+| Build a prompt by filling in a form | [Higgsfield Prompt Builder](https://github.com/niby-world/Higgsfield-Prompt-Builder) |
 | Fix something that looks wrong | [docs/13](docs/13_fixing_problems.md) |
 
 **Before you generate anything in ChatGPT**, paste the [credit guard](prompts/chatgpt/00_credit_guard.md). Clips made through ChatGPT always spend credits, even if your plan has Unlimited models.
