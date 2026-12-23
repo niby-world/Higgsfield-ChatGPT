@@ -1,0 +1,314 @@
+{
+  "title": "The Lantern Courier",
+  "shape": "16:9",
+  "language": "English",
+  "look": "Hand-drawn TV anime. Fine dark brown ink lines, flat color with one soft shadow tone, painted watercolor backgrounds with visible paper grain. Wet surfaces reflect light as simple long shapes. Faces stay simple; hands and cloth carry the acting.",
+  "avoid": "writing, logos, extra people, extra fingers, changing hair length, lantern on her left hip, realistic 3D look, lens flare, music",
+  "cast": {
+    "RIN": {
+      "identity": "19, small and wiry, a head shorter than HARU. Round face, wide dark grey eyes, straight thick eyebrows. Chin-length black hair, messy, with one white streak on HER left side.",
+      "outfit": "yellow raincoat two sizes too big with rolled sleeves, dark blue shorts over black leggings, heavy brown boots. A brass lantern as tall as her hand hangs on her RIGHT hip."
+    },
+    "HARU": {
+      "identity": "68, tall and thin, slightly bent. Long face, short white beard, tired light brown eyes, a bald head under a cap.",
+      "outfit": "dark green wool sweater with a patched elbow, grey work trousers, flat navy cap, felt slippers."
+    },
+    "ORI": {
+      "identity": "a folded bird made of cream-colored paper, the size of RIN's palm. Sharp folds, no eyes, one torn wing tip on its right.",
+      "outfit": "nothing. It is only paper, with one faint blue crease across its back."
+    }
+  },
+  "places": {
+    "HARBOR STREET": "A narrow harbor street of low wooden shops. Fixed objects: a red post box on camera left, an upside-down blue rowing boat on camera right, a stone lighthouse at the far end. Wet cobblestones in the middle are empty. Warm windows on both sides.",
+    "LIGHTHOUSE STAIRS": "A round stone stairwell with iron steps curling up and to the right. Fixed objects: a small square window on camera left, a rope handrail, a coat hook with one empty hanger. Light comes only from the window and whatever people carry.",
+    "SEA WALL": "A long stone wall between the town on camera left and a black sea on camera right. Fixed objects: iron posts with chains every few steps, a gap of missing stones in the middle, the dark lighthouse at the far end. Waves break higher than a person.",
+    "LIGHTHOUSE BALCONY": "The top of the lighthouse. A huge glass lens, taller than a person, stands on camera right inside an open iron frame. A low railing runs along camera left with the sea behind it. A brass hook hangs in the center of the lens."
+  },
+  "scenes": [
+    {
+      "id": "01",
+      "title": "The light goes out",
+      "seconds": 10,
+      "purpose": "Show who Rin is and break something.",
+      "place": "HARBOR STREET",
+      "cast": {
+        "RIN": "dry hair, raincoat open, lantern unlit on her right hip"
+      },
+      "settings": {
+        "genre": "Auto",
+        "tempo": "Steady",
+        "frame_rate": 12,
+        "color": "Calm"
+      },
+      "start": "Wide view down the street after rain. RIN is small on camera left beside a bicycle, back to us. The lighthouse beam sweeps slowly from left to right.",
+      "shots": [
+        [
+          0,
+          4,
+          "Wide shot, camera still.",
+          "RIN pulls a rope tight around a parcel on the bicycle and pats it twice. The beam passes over the roofs.",
+          "dripping water, one distant bell."
+        ],
+        [
+          4,
+          6,
+          "Medium shot from the front, camera still.",
+          "The beam crosses her face, then stops moving and dies. The warm light leaves her cheek.",
+          "a low mechanical groan, then silence."
+        ],
+        [
+          6,
+          10,
+          "Over her shoulder, slow push toward the lighthouse.",
+          "She turns to face the dark tower. RIN (puzzled, quiet): \"That's not supposed to happen.\" Her right foot takes one step.",
+          "wind beginning."
+        ]
+      ],
+      "end": "RIN seen from behind on camera left, right foot forward, the lighthouse black against the clouds.",
+      "risk": "The beam may keep turning after it should stop. If so, describe the beam as gone from second 5."
+    },
+    {
+      "id": "02",
+      "title": "The keeper",
+      "seconds": 10,
+      "purpose": "Explain the danger in one line.",
+      "place": "LIGHTHOUSE STAIRS",
+      "cast": {
+        "RIN": "out of breath, damp fringe",
+        "HARU": "seated, holding a cracked glass lamp in both hands"
+      },
+      "settings": {
+        "genre": "Family",
+        "tempo": "Slow",
+        "frame_rate": 12,
+        "color": "Sadness"
+      },
+      "start": "HARU sits on a step on camera right, looking down at the broken lamp. RIN enters from the bottom on camera left.",
+      "shots": [
+        [
+          0,
+          3,
+          "Wide shot from above, camera still.",
+          "RIN climbs three steps, sees him and stops, one hand on the rope.",
+          "boots on iron, breath."
+        ],
+        [
+          3,
+          7,
+          "Medium close-up of HARU, camera still.",
+          "He does not look up. HARU (tired, low): \"The flame is out. The boats can't see the rocks.\"",
+          "wind through the window."
+        ],
+        [
+          7,
+          10,
+          "Close-up at hip height, slow push in.",
+          "RIN's right hand moves down and closes around the brass lantern.",
+          "a small metal click."
+        ]
+      ],
+      "end": "Close-up of RIN's hand on the lantern, moonlight on the brass.",
+      "risk": "Two people in a tight space can swap sides. Keep the words camera left and camera right in every shot."
+    },
+    {
+      "id": "03",
+      "title": "One small flame",
+      "seconds": 10,
+      "purpose": "Make the flame feel alive and easy to lose.",
+      "place": "HARBOR STREET",
+      "cast": {
+        "RIN": "raincoat buttoned, damp hair, holding the lit lantern with both hands",
+        "ORI": "folded inside her chest pocket, then on top of the lantern"
+      },
+      "settings": {
+        "genre": "Auto",
+        "tempo": "Slow",
+        "frame_rate": 12,
+        "color": "Calm"
+      },
+      "start": "Close-up of the small flame inside the brass lantern. RIN's hands are cupped around it.",
+      "shots": [
+        [
+          0,
+          3,
+          "Close-up, camera still.",
+          "The flame bends sideways, almost dies, then stands up again. Her fingers move closer.",
+          "strong wind, one held breath."
+        ],
+        [
+          3,
+          7,
+          "Medium shot from the front, camera still.",
+          "ORI climbs out of her pocket with small stiff movements and sits on the lantern. RIN blinks at it, surprised, then nods once.",
+          "paper rustling."
+        ],
+        [
+          7,
+          10,
+          "Wide shot from behind, slow pull back.",
+          "She lifts her chin, turns toward camera right and starts to run.",
+          "boots on wet stone, wind rising."
+        ]
+      ],
+      "end": "RIN from behind, mid-stride, moving toward camera right, the lantern a single warm dot.",
+      "risk": "Ori may become a real bird. Repeat that it is folded paper with sharp creases."
+    },
+    {
+      "id": "04",
+      "title": "The sea wall",
+      "seconds": 12,
+      "purpose": "The hardest moment. Can she get there?",
+      "place": "SEA WALL",
+      "cast": {
+        "RIN": "soaked, hair flat to her face, lantern lit in her right hand",
+        "ORI": "pressed flat against the lantern"
+      },
+      "settings": {
+        "genre": "Fight",
+        "tempo": "Fast",
+        "frame_rate": 24,
+        "color": "Rage"
+      },
+      "start": "Side view. RIN runs from camera left to camera right along the wall. The sea is behind her.",
+      "shots": [
+        [
+          0,
+          3,
+          "Wide side view, camera moves with her.",
+          "A wave rises behind the wall and falls just after she passes. Spray hits her back and pushes her one step.",
+          "crashing water, fast steps."
+        ],
+        [
+          3,
+          5,
+          "Close-up of her boots, camera still.",
+          "Her left boot stops at a broken edge. Two small stones drop into black water.",
+          "stones, then a splash."
+        ],
+        [
+          5,
+          7,
+          "Medium shot from the front, camera still.",
+          "She steps back twice, bends her knees low and breathes in.",
+          "everything quieter for one second."
+        ],
+        [
+          7,
+          10,
+          "Wide low angle from below the gap, camera still.",
+          "She jumps from left to right with the lantern held high in her right hand. Her coat opens like a sail.",
+          "wind only."
+        ],
+        [
+          10,
+          12,
+          "Side view, camera still.",
+          "Her right boot lands, her left knee hits the stone, she keeps the lantern up. A white wave fills the frame.",
+          "a hard landing, then roaring water."
+        ]
+      ],
+      "end": "The frame is almost entirely white spray, with one warm dot of light in the center.",
+      "risk": "This is the busiest scene. If the jump fails, make it a separate 5-second clip."
+    },
+    {
+      "id": "05",
+      "title": "The paper mirror",
+      "seconds": 14,
+      "purpose": "The choice, and the reward.",
+      "place": "LIGHTHOUSE BALCONY",
+      "cast": {
+        "RIN": "soaked, scraped knee on her left legging, very tired",
+        "ORI": "damp paper, one corner curled"
+      },
+      "settings": {
+        "genre": "Auto",
+        "tempo": "Slow",
+        "frame_rate": 12,
+        "color": "Auto"
+      },
+      "start": "White glass fills the frame. It is the lens. RIN steps into view from camera left with the lantern in both hands.",
+      "shots": [
+        [
+          0,
+          3,
+          "Medium side view, camera still.",
+          "She reaches up and hangs the lantern on the brass hook in the center of the lens. The flame is tiny inside the huge glass.",
+          "wind, a small clink."
+        ],
+        [
+          3,
+          6,
+          "Close-up of RIN's face, camera still.",
+          "She waits. Nothing happens. RIN (whisper): \"Please.\"",
+          "the sea, far below."
+        ],
+        [
+          6,
+          10,
+          "Close-up of the hook, camera still.",
+          "ORI walks behind the flame, opens fold by fold into a flat square of paper and leans back like a mirror.",
+          "slow, careful paper folds."
+        ],
+        [
+          10,
+          14,
+          "Wide shot from outside, slow pull back.",
+          "The light doubles, fills every ring of the lens and sweeps out across the sea from right to left. RIN covers her eyes and laughs.",
+          "one deep warm hum, the wind drops."
+        ]
+      ],
+      "end": "Wide view of the lighthouse, fully lit, its beam reaching over a black sea.",
+      "risk": "The unfolding can turn into a melt. If it does, cut from folded to half open to flat in three separate shots."
+    },
+    {
+      "id": "06",
+      "title": "Boats come home",
+      "seconds": 14,
+      "purpose": "Let everybody breathe.",
+      "place": "LIGHTHOUSE BALCONY",
+      "cast": {
+        "RIN": "hair drying, wrapped in HARU's grey blanket, raincoat drying on the railing",
+        "HARU": "relaxed, cap in his lap, holding two cups"
+      },
+      "settings": {
+        "genre": "Family",
+        "tempo": "Slow",
+        "frame_rate": 12,
+        "color": "Joy"
+      },
+      "start": "Sunrise. RIN sits on camera left and HARU on camera right, both facing the sea with their backs to the great lens.",
+      "shots": [
+        [
+          0,
+          4,
+          "Wide shot from behind them, camera still.",
+          "Five small boats enter the calm harbor in a line. HARU hands her a cup.",
+          "gulls, a distant bell."
+        ],
+        [
+          4,
+          8,
+          "Medium two-shot from the front, camera still.",
+          "HARU looks at the lantern hanging in the lens. HARU (warm): \"Your father carried it the same way.\"",
+          "soft water."
+        ],
+        [
+          8,
+          11,
+          "Close-up of RIN, camera still.",
+          "She does not answer. Her eyes shine. She smiles into her cup.",
+          "one breath out through the nose."
+        ],
+        [
+          11,
+          14,
+          "Close-up of her knee, then slow tilt up to the sky.",
+          "A new white paper bird with two perfect wings lands on the blanket, waits, and flies off.",
+          "paper wings, a bell."
+        ]
+      ],
+      "end": "Pale gold sky with one small paper bird leaving the top of the frame.",
+      "risk": "The new bird should not look like Ori. It is white, with no torn wing."
+    }
+  ]
+}
