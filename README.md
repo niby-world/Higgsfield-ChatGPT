@@ -11,7 +11,9 @@ It covers the whole path: connecting the two, finding a story, designing charact
 | Connect ChatGPT to Higgsfield | [docs/01](docs/01_connect_chatgpt.md) |
 | Make a clip in the next few minutes | [docs/02](docs/02_first_clip_in_chatgpt.md) |
 | Copy a finished prompt | [prompts/genres](prompts/genres/README.md) |
-| See a whole project | [The Lantern Courier](examples/lantern_courier/README.md) |
+| Borrow a character | [Character bank](prompts/character_bank.md) |
+| Start with a small project | [Last Stop, Moon Street](examples/last_stop_moon_street/README.md) |
+| See a bigger project | [The Lantern Courier](examples/lantern_courier/README.md) |
 | Fix something that looks wrong | [docs/13](docs/13_fixing_problems.md) |
 
 **Before you generate anything in ChatGPT**, paste the [credit guard](prompts/chatgpt/00_credit_guard.md). Clips made through ChatGPT always spend credits, even if your plan has Unlimited models.
@@ -29,13 +31,16 @@ It covers the whole path: connecting the two, finding a story, designing charact
 ## What's inside
 
 ```
-docs/        14 guides, in reading order
+docs/        14 guides in reading order, plus experiments and a glossary
 prompts/
   chatgpt/   8 helpers to paste into ChatGPT
   genres/    8 complete scene prompts
+  character_bank.md  12 original characters
+  location_bank.md   10 places
   camera_moves.md, movement_phrases.md, look_blocks.md
 examples/
   lantern_courier/   a 70-second short, fully planned
+  last_stop_moon_street/   a 53-second short, the easier first project
   chatgpt_session/   what a planning chat looks like
   vertical_short/    a 15-second 9:16 clip
 templates/   blank sheets, scene prompt, continuity and take logs
