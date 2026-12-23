@@ -1,0 +1,216 @@
+{
+  "title": "Last Stop, Moon Street",
+  "shape": "16:9",
+  "language": "English",
+  "look": "Old hand-painted cel anime. Slightly uneven dark blue ink lines, limited colors, one hard shadow tone, soft film grain. Night scenes keep detail in the blacks. Small lamps have a round soft glow.",
+  "avoid": "writing, numbers, logos, extra passengers, extra fingers, changing uniforms, realistic 3D look, music",
+  "cast": {
+    "INES": {
+      "identity": "41, tall and square-shouldered. Long face, grey eyes, silver hair in one thick braid over HER right shoulder.",
+      "outfit": "dark plum uniform coat with bone buttons, white gloves, polished black boots. A round ticket punch on a chain at her waist."
+    },
+    "TAMSIN": {
+      "identity": "24, small and quick, a head and a half shorter than INES. Pointed chin, amber eyes, ginger hair cut in uneven steps.",
+      "outfit": "moss green jacket with many pockets, grey trousers, soft shoes. A leather map tube across her back."
+    }
+  },
+  "places": {
+    "TRAIN CARRIAGE": "A narrow night train carriage. Aisle in the middle, dark red seats on both sides. Fixed objects: a green curtain on camera left, a round clock without numbers above the far door, brass lamps over every second seat. Blue city light slides through the windows.",
+    "MOON STREET": "A tiny station platform on a hill at night. Fixed objects: one bench on camera left, one tall lamp on camera right, a small white house with a dark window beyond the fence. A very large pale moon low behind the house."
+  },
+  "scenes": [
+    {
+      "id": "01",
+      "title": "Ticket, please",
+      "seconds": 12,
+      "purpose": "Two people who both know something.",
+      "place": "TRAIN CARRIAGE",
+      "cast": {
+        "INES": "calm",
+        "TAMSIN": "out of breath, hiding behind the green curtain"
+      },
+      "settings": {
+        "genre": "Thriller",
+        "tempo": "Steady",
+        "frame_rate": 12,
+        "color": "Auto"
+      },
+      "start": "The empty carriage. The green curtain on camera left moves slightly, although the windows are closed.",
+      "shots": [
+        [
+          0,
+          4,
+          "Wide shot, camera still.",
+          "INES enters through the far door and walks down the aisle. Her hand touches each seat as she passes.",
+          "train wheels, slow boots."
+        ],
+        [
+          4,
+          7,
+          "Close-up of the floor, camera still.",
+          "INES's black boots stop beside the curtain. Two soft shoes are visible under it.",
+          "the boots stop, wheels go on."
+        ],
+        [
+          7,
+          12,
+          "Medium shot, camera still.",
+          "INES faces forward, not the curtain, and holds out one white glove. INES (polite): \"Ticket, please.\" A pause. A small hand comes out and gives her a button.",
+          "one metal click from the ticket punch."
+        ]
+      ],
+      "end": "INES on camera right holding a green button up to the lamp, the curtain on camera left.",
+      "risk": "The shoes under the curtain can turn into boots. Say soft grey shoes."
+    },
+    {
+      "id": "02",
+      "title": "What was stolen",
+      "seconds": 14,
+      "purpose": "Make the thief likeable.",
+      "place": "TRAIN CARRIAGE",
+      "cast": {
+        "INES": "seated, back very straight",
+        "TAMSIN": "seated, holding the map tube with both arms"
+      },
+      "settings": {
+        "genre": "Family",
+        "tempo": "Slow",
+        "frame_rate": 12,
+        "color": "Calm"
+      },
+      "start": "INES on camera right and TAMSIN on camera left sit facing each other by the window.",
+      "shots": [
+        [
+          0,
+          3,
+          "Medium two-shot, camera still.",
+          "Nobody speaks. City lights cross both faces from left to right.",
+          "wheels."
+        ],
+        [
+          3,
+          7,
+          "Close-up of TAMSIN, camera still.",
+          "She looks at the tube. TAMSIN (small voice): \"It's not gold. It's where I used to live.\"",
+          "wheels, softer."
+        ],
+        [
+          7,
+          11,
+          "View from above the small table, camera still.",
+          "TAMSIN unrolls an old hand-drawn map. One house is drawn in red.",
+          "dry paper."
+        ],
+        [
+          11,
+          14,
+          "Close-up of INES, very slow push in.",
+          "Her eyes stop on the red house. The corner of her mouth moves, only a little.",
+          "the wheels slow down."
+        ]
+      ],
+      "end": "Close-up of INES looking down, lamp light on her silver braid.",
+      "risk": "The map may grow letters. Ask for simple lines and little houses only."
+    },
+    {
+      "id": "03",
+      "title": "A stop that does not exist",
+      "seconds": 12,
+      "purpose": "The conductor makes a choice.",
+      "place": "TRAIN CARRIAGE",
+      "cast": {
+        "INES": "standing",
+        "TAMSIN": "confused, half out of her seat"
+      },
+      "settings": {
+        "genre": "Auto",
+        "tempo": "Steady",
+        "frame_rate": 12,
+        "color": "Auto"
+      },
+      "start": "INES stands in the aisle beside a red emergency handle on the wall on camera right.",
+      "shots": [
+        [
+          0,
+          3,
+          "Medium shot, camera still.",
+          "INES buttons her coat to the top, slowly.",
+          "wheels."
+        ],
+        [
+          3,
+          6,
+          "Close-up of the handle, camera still.",
+          "A white glove closes around it and pulls down once.",
+          "a heavy clunk, long brakes."
+        ],
+        [
+          6,
+          9,
+          "Wide shot, camera still.",
+          "Everything leans toward the far door. TAMSIN grabs a seat. INES does not move at all.",
+          "metal, then steam."
+        ],
+        [
+          9,
+          12,
+          "Medium shot of INES from the front, camera still.",
+          "INES (as if every night): \"Moon Street. Last stop.\"",
+          "silence."
+        ]
+      ],
+      "end": "INES facing us, the carriage door behind her opening onto white moonlight.",
+      "risk": "The lean can look like the camera tilting. Say the room stays level and the people lean."
+    },
+    {
+      "id": "04",
+      "title": "The light goes on",
+      "seconds": 15,
+      "purpose": "Home.",
+      "place": "MOON STREET",
+      "cast": {
+        "INES": "in the train door",
+        "TAMSIN": "on the platform, map open in her hands"
+      },
+      "settings": {
+        "genre": "Auto",
+        "tempo": "Slow",
+        "frame_rate": 12,
+        "color": "Calm"
+      },
+      "start": "TAMSIN stands on the platform with her back to us. The small dark house is ahead of her under the huge moon.",
+      "shots": [
+        [
+          0,
+          4,
+          "Wide shot from behind, camera still.",
+          "She raises the map until the drawn house covers the real one. They match.",
+          "night insects."
+        ],
+        [
+          4,
+          7,
+          "Close-up of TAMSIN, camera still.",
+          "She lowers the map. Her eyes are wet. She does not blink.",
+          "one long breath."
+        ],
+        [
+          7,
+          11,
+          "Wide shot, camera still.",
+          "A warm light turns on in the window of the house.",
+          "a door, far away."
+        ],
+        [
+          11,
+          15,
+          "View from inside the train, slow pull back.",
+          "TAMSIN runs toward the house. INES, close to us on camera right, punches a hole in the green button and puts it in her pocket.",
+          "one metal click, then the train begins to move."
+        ]
+      ],
+      "end": "The little house with one lit window getting smaller through the train door.",
+      "risk": "Four shots with very different sizes. If the last one fails, make it a separate 4-second clip."
+    }
+  ]
+}

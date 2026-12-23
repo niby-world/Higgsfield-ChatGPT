@@ -9,8 +9,11 @@ sys.path.insert(0, str(ROOT / "tools"))
 import build_prompts
 import credits
 
-EXAMPLE = ROOT / "examples" / "lantern_courier"
-PROJECT = json.loads((EXAMPLE / "project.json").read_text(encoding="utf-8"))
+PROJECTS = {
+    path.parent: json.loads(path.read_text(encoding="utf-8"))
+    for path in sorted((ROOT / "examples").glob("*/project.json"))
+}
+PROJECT = PROJECTS[ROOT / "examples" / "lantern_courier"]
 
 
 class Credits(unittest.TestCase):
@@ -26,8 +29,9 @@ class Credits(unittest.TestCase):
 
 
 class Prompts(unittest.TestCase):
-    def test_example_is_valid(self):
-        self.assertEqual(build_prompts.check(PROJECT), [])
+    def test_examples_are_valid(self):
+        for folder, project in PROJECTS.items():
+            self.assertEqual(build_prompts.check(project), [], folder.name)
 
     def test_gap_is_found(self):
         broken = copy.deepcopy(PROJECT)
@@ -35,9 +39,10 @@ class Prompts(unittest.TestCase):
         self.assertTrue(build_prompts.check(broken))
 
     def test_saved_prompts_are_current(self):
-        for scene in PROJECT["scenes"]:
-            saved = (EXAMPLE / "scenes" / f"scene_{scene['id']}.md").read_text(encoding="utf-8")
-            self.assertEqual(saved, build_prompts.build(PROJECT, scene))
+        for folder, project in PROJECTS.items():
+            for scene in project["scenes"]:
+                saved = (folder / "scenes" / f"scene_{scene['id']}.md").read_text(encoding="utf-8")
+                self.assertEqual(saved, build_prompts.build(project, scene))
 
 
 if __name__ == "__main__":
