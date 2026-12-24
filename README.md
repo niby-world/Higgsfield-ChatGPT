@@ -1,6 +1,6 @@
 # Higgsfield + ChatGPT: make your own anime
 
-A complete beginner-friendly guide by [niby-world](https://github.com/niby-world) to planning anime in ChatGPT and making it with Higgsfield Anime Studio.
+A complete beginner-friendly guide by [nibys.world](https://nibys.world) to planning anime in ChatGPT and making it with Higgsfield Anime Studio.
 
 It covers the whole path: connecting the two, finding a story, designing characters, writing prompts, making clips, and joining them into a short film.
 
